@@ -1,0 +1,15 @@
+header ul {
+      display: flex;
+    flex-direction: row;
+    padding: 20px;
+    justify-content: end;
+    gap: 20px;
+      
+
+}
+header{
+    background-color: deeppink;
+    background-attachment: fixed;
+    margin: cover;
+    height: 70px;
+}

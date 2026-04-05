@@ -1,0 +1,54 @@
+body{
+     background-image: url("https://i.pinimg.com/736x/e8/02/5a/e8025ac8ca9f924ab884e86ddc3e4dac.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center; 
+     /* background-color: #fff5e6;  */
+}
+h1,h3{
+    color: black;
+}
+p{
+    color: black;
+    font-size: larger;
+}
+button{
+    border-radius: 20px;
+    padding: 20px;
+    height: 4px;
+    width: 150px;
+    font-weight: bolder;
+    
+}
+button:hover{
+     background-color:orange;
+}
+.head{
+      margin-left: 100px;
+      margin-top: 20px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h3{
+    margin-left: 100px;
+}
+img{
+    padding: 40px;
+    border-radius: 15px;
+}
+.para{
+    margin-left: 100px;
+}
+h2{
+    color:black;
+}
+.green{
+    color:black;
+    padding: 100px;
+    font: size 4px;
+}
+.white{
+    font-size: large;
+    font-weight: bold;
+}

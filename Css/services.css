@@ -1,0 +1,28 @@
+ button{
+    margin-right: 100px;
+} 
+/* .card {
+    width: 250px;
+    height: 340px;
+} */
+
+.don button{
+   margin-left: 600px;
+   padding: 10px;
+   border-radius: 10px;
+}
+p{
+    margin-left: 50px;
+}
+.don button:hover{
+background-color: rgba(255, 0, 0, 0.781);
+    
+}
+body{
+    background-image: url("https://i.pinimg.com/1200x/68/4b/10/684b10879259ee8b53afc5935a5158b0.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size:cover;
+}
+

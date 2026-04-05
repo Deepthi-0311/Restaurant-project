@@ -1,0 +1,112 @@
+body{
+margin:0;
+font-family:Arial;
+background:#111;
+color:white;
+}
+
+.menu{
+width:80%;
+margin:auto;
+text-align:center;
+}
+
+h1{
+font-size:50px;
+letter-spacing:3px;
+}
+
+.sub{
+margin-bottom:50px;
+color:#ddd;
+}
+
+.section{
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin:40px 0;
+}
+
+.section.reverse{
+flex-direction:row-reverse;
+}
+
+.text{
+width:45%;
+text-align:left;
+}
+
+.text h2{
+background:orange;
+display:inline-block;
+padding:10px 20px;
+border-radius:5px;
+color:black;
+}
+
+ul{
+list-style:none;
+padding:0;
+margin-top:20px;
+}
+
+ul li{
+display:flex;
+justify-content:space-between;
+margin:10px 0;
+font-size:18px;
+}
+
+.image{
+width:40%;
+}
+
+.image img{
+width:100%;
+border-radius:50%;
+border:8px solid orange;
+}
+
+
+/* table booking */
+
+.cl{
+    background-color: rgba(255, 127, 80, 0.568);
+}
+
+.action{
+    margin-top: 50px;
+     color: black;
+     gap: 15px;
+}
+.head{
+    font-family: Arial;
+    color: black;
+}
+h3{
+    color: black
+}
+td{
+    padding: 10px;
+}
+input{
+    height: 25px;
+    width: 300px;
+    border-radius: 15px;
+    border-color: transparent;
+}
+button{
+    height: 40px;
+    width: 100px;
+    border-radius: 30px;
+    border-color: transparent;
+}
+input:hover{
+    background-color: rgba(255, 192, 203, 0.938);
+}
+button:hover{
+    background-color: rgba(255, 192, 203, 0.938);
+}
+
+

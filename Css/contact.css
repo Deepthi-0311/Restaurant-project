@@ -1,0 +1,33 @@
+input {
+  padding: 6px;
+  width: 300px;
+ border-radius: 30px;
+}
+body{
+  background-image: url("https://i.pinimg.com/originals/75/02/12/7502128714c4828efd9c15a7e531f8a0.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size:cover;
+}
+td {
+  padding: 8px;
+}
+button{
+    padding: 10px;
+    border-radius: 30px;
+    width: 100px;
+   
+}
+button:hover{
+ background-color: orange;
+}
+.cls{
+  background-color: rgba(255, 255, 255, 0.507);
+    width: max-content;
+    position: center;
+    border-radius: 30px;
+    margin-top: 100px;
+    padding: 30px;
+    box-shadow: 5px 5px 10px rgb(255, 255, 255) ;
+}
